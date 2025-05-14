@@ -1,1 +1,3 @@
-Welcome to the mulaco wiki!
+# 主页
+
+## FAQ 请访问
